@@ -1,0 +1,12 @@
+ChampSim, Copyright The ChampSim Contributors. See LICENSE and CITATION.cff.
+Source: https://github.com/CMU-SAFARI/ChampSim
+Revision: 6513c5c45212ca677a9f046a51f278a70b0360f0
+
+The submission modules in submissions/ come from the respective DPC4 authors.
+Source: https://github.com/CMU-SAFARI/DPC4
+Revision: 051684493c8439312b9c4c3af38fa25100834afa
+Original notices and terms remain with their respective files.
+
+This research version adds eviction tracking, per-level prefetch buffers,
+age-based promotion, an L1D victim cache, statistics and build targets.
+BertiGO, EDP, SPPAM and gBerti include changes for buffered cache lines.

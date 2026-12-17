@@ -1,0 +1,13 @@
+{
+  "name": "champsim",
+  "version-string": "1.0",
+  "dependencies": [
+    "cli11",
+    "nlohmann-json",
+    "fmt",
+    "bzip2",
+    "liblzma",
+    "zlib"
+  ],
+  "builtin-baseline": "1de2026f28ead93ff1773e6e680387643e914ea1"
+}
